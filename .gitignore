@@ -1,2 +1,14 @@
-bin/
 *.class
+*.jar
+*.war
+*.ear
+
+bin/
+build/
+out/
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
