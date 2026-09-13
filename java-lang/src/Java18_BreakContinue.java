@@ -15,6 +15,14 @@ public class Java18_BreakContinue {
                 continue; // Skip even numbers
             }
             System.out.println("Continue Loop: " + j);
+
+            // Skip odd numbers
+            for (int k = 0; k < 10; k++) {
+                if (k % 2 != 0) {
+                    continue; // Skip odd numbers
+                }
+                System.out.println("Continue Loop (Even Numbers): " + k);
+            }
         }
     }
 }

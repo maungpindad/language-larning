@@ -56,32 +56,25 @@ public class Java13_SwtitchStatement {
         switch (grade) {
             case "A" -> System.out.println("You're the best!");
             case "B", "C" -> System.out.println("You're good enough");
+            case "D" -> {
+                System.out.println("You're not good enough");
+                System.out.println("You need to work harder");
+            }
             default -> {
                 System.out.println("You're ewww");
             }
         }
 
         // Yield is used to return a value from a switch expression. Here's an example:
-        String category = "Fiction";
-        int totalSold = 5;
+        String mybelief = "right";
 
-        int unitPrice = switch (category) {
-            case "schoolBook" -> 50000;
-            case "Fiction" -> {
-                if (totalSold > 3) {
-                    yield 35000;
-                } else {
-                    yield 40000;
-                }
-            }
-            case "Rare" -> {
-                System.out.println("Rare collection!");
-                yield 100000;
-            }
-            default -> 0;
+        String politicalBelief = switch (mybelief) {
+            case "right" -> "You are a nazi and hitler is your idol, Heil Hitler";
+            case "left" -> "You are a communist and your kiss stalin as*. Best regards from the gulag";
+            case "center" -> "You are a centrist and you are a coward";
+            default -> "You are a centrist";
         };
-        System.out.println("Unit price of book " + unitPrice);
-        System.out.println("Total to be paid " + (unitPrice * totalSold));
 
+        System.out.println("Your political belief is: " + politicalBelief);
     }
 }

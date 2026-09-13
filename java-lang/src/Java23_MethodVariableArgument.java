@@ -27,7 +27,7 @@ public class Java23_MethodVariableArgument {
 
     public static void main(String[] args) {
         invitation("Budi", "Agus", "Sari", "Rian");
-        System.out.println(); // Spasi antar output
+        System.out.println(); // space line for better readability
 
         invitation("Ani", "Lia");
         System.out.println();

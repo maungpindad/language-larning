@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "bash-scripting"
+		},
+		{
+			"path": "c-lang"
+		},
+		{
+			"path": "java-lang"
+		},
+		{
+			"path": "python-lang"
+		}
+	]
+}
